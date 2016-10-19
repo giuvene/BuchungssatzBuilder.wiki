@@ -32,27 +32,4 @@ Die wichtigsten Buchungen für die Erfolgskonten:
 
 Übersicht: Bestands- und Erfolgskonten:
 
-* Bestandskonto Aktiv(z.B. Maschinen)
-Soll					Haben
-Anfangsbestand (AB)			- Abgänge
-+ Zugänge				Schlussbestand (SB) als Saldo
-	
-* Bestandskonto Passiv (z.B. Eigenkapital)
-Soll					Haben
-- Abgänge				Anfangsbestand (AB)
-Schlussbestand (SB) als Saldo	        + Zugänge
-
-* Erfolgskonten (GuV)
-Soll					Haben
-Eigenkapitalminderungen		        Eigenkapitalmehrungen
-Aufwendungen				Erträge
-
-* Aufwandskonten (z.B. Miete)
-Soll					Haben
-Aufwendungen				Aufwandminderungen
-					Saldo: GuV
-
-* Ertragskonten ( z.B. Umsatzerlöse)
-Soll					Haben
-Erlösminderungen			Erträge
-Saldo: GuV
+<a href="http://www.directupload.net" target="_blank"><img src="http://fs5.directupload.net/images/161019/fs23drf7.jpg" title="Kostenlos Bilder und Fotos hochladen"></a>
